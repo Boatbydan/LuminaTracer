@@ -12,7 +12,7 @@ dist
 *.db
 *.spec
 
-# record
+# build & record
 ppack
 d_rec
 data
@@ -20,3 +20,4 @@ cpp*
 debug*
 setup*
 migrations
+competition
